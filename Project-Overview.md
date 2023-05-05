@@ -23,4 +23,4 @@ Targeting a Raspberry Pi
 # Shared Material
 # Source Code Organization
 Schedule Page
-https://github.com/users/ifuterman/projects/2
+https://github.com/users/ifuterman/projects/2/views/1?groupedBy%5BcolumnId%5D=42259491
