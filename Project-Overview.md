@@ -1,0 +1,25 @@
+# Overview
+This is the training final project. The task is to develop a set of software tools to learn how to work with the hardware.
+## Goal
+Develop a device to monitor temperature, humidity and air pressure. 
+The device will:
+* Read sensor readings;
+* Archiving of parameters with a given discreteness;
+* Output the information about the current parameters on the display;
+* Receive commands and transmit responses to commands from external devices via TCP/IP
+# Target Build System
+I plan to use Buildtoot in the project.
+# Hardware Platform
+The Raspberry Pi 4 is used for the task. The BME680 combination environmental monitoring device is used to collect environmental parameters. To display the information a mini OLED display is used. Additionally, LEDs are used for debugging and displaying operating modes
+## Diagram
+![image](https://user-images.githubusercontent.com/22131565/236463405-412c5beb-9589-48f5-a782-d077e4ca025b.png)
+
+# Open Source Projects Used
+# Previously Discussed Content
+I will use the upgraded aesdchar driver and sicketserver
+# New Content
+I2C driver
+Targeting a Raspberry Pi
+# Shared Material
+# Source Code Organization
+Schedule Page
