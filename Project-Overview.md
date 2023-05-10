@@ -15,6 +15,8 @@ The Raspberry Pi 4 is used for the task. The BME680 combination environmental mo
 ![image](https://user-images.githubusercontent.com/22131565/236463405-412c5beb-9589-48f5-a782-d077e4ca025b.png)
 
 # Open Source Projects Used
+1. [buildroot](https://buildroot.org/)
+2. [i2c-dev](https://www.kernel.org/doc/Documentation/i2c/dev-interface)
 # Previously Discussed Content
 I will use the upgraded aesdchar driver and sicketserver
 # New Content
