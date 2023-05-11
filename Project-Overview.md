@@ -35,3 +35,4 @@ Repository for buildroot - [buildrot repository](https://github.com/cu-ecen-aeld
 3. bildroot configured
 4. Created scripts for buildroot and init.d
 5. Raspberry 4 started without external devices with enabled i2c bus
+6. Created repository for software implementation [repository](https://github.com/ifuterman/raspi-air)
