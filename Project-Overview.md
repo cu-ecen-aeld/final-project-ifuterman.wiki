@@ -1,5 +1,11 @@
 # Overview
 This is the training final project. The task is to develop a set of software tools to learn how to work with the hardware.
+The device will:
+- collect the current values of the environmental parameters;
+- store the archive of readings for a specified period of time;
+- display the current parameter values on the OLED display;
+- respond to requests from other devices via socket and text set of commands 
+
 ## Goal
 Develop a device to monitor temperature, humidity and air pressure. 
 The device will:
@@ -26,7 +32,6 @@ Targeting a Raspberry Pi
 # Source Code Organization
 Repository for buildroot - [buildrot repository](https://github.com/cu-ecen-aeld/final-project-ifuterman)
 Repository for software implementation [repository](https://github.com/ifuterman/raspi-air)
-
 [Schedule Page](https://github.com/users/ifuterman/projects/2/views/1?groupedBy%5BcolumnId%5D=42259491)
 
 # Sprint description
