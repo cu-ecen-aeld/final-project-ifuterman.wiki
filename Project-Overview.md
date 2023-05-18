@@ -25,6 +25,7 @@ Targeting a Raspberry Pi
 # Shared Material
 # Source Code Organization
 Repository for buildroot - [buildrot repository](https://github.com/cu-ecen-aeld/final-project-ifuterman)
+Repository for software implementation [repository](https://github.com/ifuterman/raspi-air)
 
 [Schedule Page](https://github.com/users/ifuterman/projects/2/views/1?groupedBy%5BcolumnId%5D=42259491)
 
