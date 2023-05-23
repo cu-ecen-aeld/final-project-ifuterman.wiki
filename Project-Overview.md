@@ -42,3 +42,13 @@ Repository for software implementation [repository](https://github.com/ifuterman
 4. Created scripts for buildroot and init.d
 5. Raspberry 4 started without external devices with enabled i2c bus
 6. Created repository for software implementation [repository](https://github.com/ifuterman/raspi-air)
+## Sprint 2
+1. Wiring all devices
+2. Create driver for 0.91`` OLED display
+3. Create driver for air quality detectors
+4. Create daemon for sending current data to display
+## Sprint 3
+1. Update aesd driver:
+1.1 Commands for writing and reading measurement archive
+1.2 Commands for reading current measuerments
+1.3 Testing with desktop PC
